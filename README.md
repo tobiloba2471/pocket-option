@@ -1,0 +1,2 @@
+# pocket-option
+trading Ai
